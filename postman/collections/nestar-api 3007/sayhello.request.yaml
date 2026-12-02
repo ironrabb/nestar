@@ -1,0 +1,14 @@
+$kind: graphql-request
+description: ""
+url: http://localhost:3007/graphql
+query: |
+  
+
+  query SayHello {
+      sayHello
+  }
+variables: ""
+settings: {}
+schema:
+  source: auto
+order: 3000

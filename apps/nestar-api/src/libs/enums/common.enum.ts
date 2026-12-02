@@ -6,7 +6,6 @@ export enum Message {
   REMOVE_FAILED = 'Remove failed!',
   UPLOAD_FAILED = 'Upload failed!',
   BAD_REQUEST = 'Bad Request',
-
   NO_MEMBER_NICK = 'No member with that member nick!',
   BLOCKED_USER = 'You have been blocked!',
   WRONG_PASSWORD = 'Wrong password, try again!',
