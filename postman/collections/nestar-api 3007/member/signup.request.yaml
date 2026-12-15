@@ -43,4 +43,4 @@ variables: "{\"input\": {\r
 settings: {}
 schema:
   source: auto
-order: 1000
+order: 8000

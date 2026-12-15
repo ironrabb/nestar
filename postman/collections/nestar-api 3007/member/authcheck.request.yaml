@@ -1,0 +1,24 @@
+$kind: graphql-request
+description: ""
+url: http://localhost:3007/graphql
+query: |
+  query CheckAuth {
+      checkAuth
+  }
+variables: "{\"input\": {\r
+
+  \  \"memberNick\": \"ironn\",\r
+
+  \  \"memberPhone\": \"010687477755\",\r
+
+  \  \"memberPassword\": \"damir2020\"\r
+
+  }}"
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+schema:
+  source: auto
+order: 2000

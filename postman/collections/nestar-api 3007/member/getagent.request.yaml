@@ -1,0 +1,16 @@
+$kind: graphql-request
+description: ""
+url: http://localhost:3007/graphql
+query: |
+  query GetAgents {
+      getAgents(input: { page: 2, limit: 10, search: { text: null } })
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin}}"
+schema:
+  source: auto
+order: 1000

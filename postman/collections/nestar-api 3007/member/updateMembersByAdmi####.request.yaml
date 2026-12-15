@@ -1,0 +1,47 @@
+$kind: graphql-request
+description: ""
+url: http://localhost:3007/graphql
+query: |
+  mutation UpdateMemberByAdmin {
+      updateMemberByAdmin(
+          input: {
+              _id: "6b16783b634fbab4a148f8f0"
+              memberFullName: "admintarfdan ozgartrildi"
+          }
+      ) {
+          memberType
+          memberStatus
+          memberAuthType
+          memberPhone
+          memberNick
+          memberFullName
+          memberImage
+          memberAddress
+          memberDesc
+          memberProperties
+          memberArticles
+          memberFollowers
+          memberFollowings
+          memberPoints
+          memberLikes
+          memberViews
+          memberComments
+          memberRank
+          memberWarnings
+          memberBlocks
+          deletedAt
+          createdAt
+          updatedAt
+          accessToken
+          _id
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin}}"
+schema:
+  source: auto
+order: 4000

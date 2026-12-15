@@ -1,0 +1,9 @@
+name: nestar_local
+values:
+  - key: user
+    value: ''
+  - key: agent
+    value: ''
+  - key: admin
+    value: ''
+color: 120

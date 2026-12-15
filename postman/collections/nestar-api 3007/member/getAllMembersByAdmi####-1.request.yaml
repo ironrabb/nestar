@@ -1,0 +1,48 @@
+$kind: graphql-request
+name: getAllMembersByAdmi####
+description: ""
+url: http://localhost:3007/graphql
+query: |
+  query GetAllMembersByAdmin {
+      getAllMembersByAdmin(input: { page: 1, limit: 10, search: {  } }) {
+          list {
+              _id
+              memberType
+              memberStatus
+              memberNick
+              memberPhone
+              memberViews
+              createdAt
+              memberFullName
+              memberImage
+              memberAuthType
+              memberAddress
+              memberDesc
+              memberProperties
+              memberArticles
+              memberFollowers
+              memberFollowings
+              memberPoints
+              memberLikes
+              memberComments
+              memberRank
+              memberWarnings
+              memberBlocks
+              deletedAt
+              updatedAt
+              accessToken
+          }
+          metaCounter {
+              total
+          }
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin}}"
+schema:
+  source: auto
+order: 3864

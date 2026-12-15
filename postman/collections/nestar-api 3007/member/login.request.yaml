@@ -28,10 +28,11 @@ query: |
           deletedAt
           createdAt
           updatedAt
+          accessToken
       }
   }
 variables: ""
 settings: {}
 schema:
   source: auto
-order: 2000
+order: 9000

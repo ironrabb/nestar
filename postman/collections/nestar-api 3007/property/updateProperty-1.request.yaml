@@ -1,0 +1,43 @@
+$kind: graphql-request
+name: updateProperty
+url: http://localhost:3007/graphql
+query: |
+  mutation UpdateProperty {
+      updateProperty(
+          input: { _id: "6b1d39008ed378a55938a135", propertyDesc: "update by iron" }
+      ) {
+          _id
+          propertyType
+          propertyStatus
+          propertyLocation
+          propertyAddress
+          propertyTitle
+          propertyPrice
+          propertySquare
+          propertyBeds
+          propertyRooms
+          propertyViews
+          propertyLikes
+          propertyComments
+          propertyRank
+          propertyImages
+          propertyDesc
+          propertyBarter
+          propertyRent
+          memberId
+          soldAt
+          deletedAt
+          constructedAt
+          createdAt
+          updatedAt
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+schema:
+  source: auto
+order: 3000

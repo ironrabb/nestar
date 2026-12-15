@@ -1,0 +1,54 @@
+$kind: graphql-request
+name: getProperties
+url: http://localhost:3007/graphql
+query: |
+  query GetProperties {
+      getProperties(
+          input: {
+              direction: DESC
+              limit: 10
+              sort: null
+              page: 1
+              search: { pricesRange: { start: 1, end: 500000 } }
+          }
+      ) {
+          metaCounter {
+              total
+          }
+          list {
+              _id
+              propertyType
+              propertyStatus
+              propertyLocation
+              propertyAddress
+              propertyTitle
+              propertySquare
+              propertyBeds
+              propertyRooms
+              propertyViews
+              propertyLikes
+              propertyComments
+              propertyRank
+              propertyImages
+              propertyDesc
+              propertyBarter
+              propertyRent
+              memberId
+              soldAt
+              deletedAt
+              constructedAt
+              createdAt
+              updatedAt
+              propertyPrice
+          }
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+schema:
+  source: auto
+order: 4854

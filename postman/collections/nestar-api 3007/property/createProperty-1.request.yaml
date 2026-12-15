@@ -1,0 +1,37 @@
+$kind: graphql-request
+name: createProperty
+url: http://localhost:3007/graphql
+query: |
+  mutation {
+      createProperty(
+          input: {
+              propertyLocation: SEOUL
+              propertyAddress: "Gangnam 12"
+              propertyTitle: "Yangi kvartira"
+              propertyPrice: 500000
+              propertySquare: 84
+              propertyBeds: 3
+              propertyRooms: 4
+              propertyImages: [
+                  "uploads/property/af11d608-77a2-4202-9f21-12250e1b9b4c.jpg"
+                  "uploads/property/a9b700a5-ecaa-4fb8-8237-58b3eac217b9.jpg"
+                  "uploads/property/c79af695-d22f-411a-b371-10e046a9d8d6.jpg"
+                  "uploads/property/23e57203-ede7-4ac0-8327-8000dbe08a02.jpg"
+              ]
+              propertyType: APARTMENT
+          }
+      ) {
+          _id
+          propertyTitle
+          memberId
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+schema:
+  source: auto
+order: 1000

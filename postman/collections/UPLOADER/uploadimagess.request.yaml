@@ -1,0 +1,48 @@
+$kind: http-request
+url: http://localhost:3007/graphql
+method: POST
+headers:
+  apollo-require-preflight: "true"
+body:
+  type: formdata
+  content:
+    - type: text
+      key: operations
+      value: '{ "query": "mutation ImagesUploader($files: [Upload!]!, $target: String!) { imagesUploader(files: $files, target: $target) }", "variables": { "files": [null, null, null, null], "target": "property" }}'
+      description: ""
+      disabled: false
+    - type: text
+      key: map
+      value: '{ "0": ["variables.files.0"], "1": ["variables.files.1"], "2": ["variables.files.2"], "3": ["variables.files.3"], "4": ["variables.files.4"] }'
+      description: ""
+      disabled: false
+    - type: file
+      key: "0"
+      src:
+        - /C:/Users/Admin/Downloads/Property Investing Course for Beginners.jpg
+        - /C:/Users/Admin/Desktop/me.jpg
+      description: ""
+      disabled: false
+    - type: file
+      key: "1"
+      src:
+        - /C:/Users/Admin/Downloads/download.jpg
+      description: ""
+      disabled: false
+    - type: file
+      key: "2"
+      src:
+        - /C:/Users/Admin/Downloads/download (3).jpg
+      description: ""
+      disabled: false
+    - type: file
+      key: "3"
+      src:
+        - /C:/Users/Admin/Downloads/download (1).jpg
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+order: 2000
