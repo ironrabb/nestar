@@ -1,0 +1,47 @@
+$kind: graphql-request
+url: http://localhost:3007/graphql
+query: |
+  query GetAgentProperties {
+      getAgentProperties(
+          input: { page: 1, limit: 100000, sort: "createdAt", direction: DESC, search: {  } }
+      ) {
+          list {
+              _id
+              propertyType
+              propertyStatus
+              propertyLocation
+              propertyAddress
+              propertyTitle
+              propertyPrice
+              propertySquare
+              propertyBeds
+              propertyRooms
+              propertyViews
+              propertyLikes
+              propertyComments
+              propertyRank
+              propertyImages
+              propertyDesc
+              propertyBarter
+              propertyRent
+              memberId
+              soldAt
+              deletedAt
+              constructedAt
+              createdAt
+              updatedAt
+          }
+          metaCounter {
+              total
+          }
+      }
+  }
+variables: ""
+settings: {}
+auth:
+  type: bearer
+  credentials:
+    token: "{{agent}}"
+schema:
+  source: auto
+order: 5000

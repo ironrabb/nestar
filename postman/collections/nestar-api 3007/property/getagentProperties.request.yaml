@@ -44,4 +44,4 @@ auth:
     token: "{{agent}}"
 schema:
   source: auto
-order: 5000
+order: 8000
